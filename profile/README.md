@@ -62,10 +62,9 @@ A business network management system: a **Spring Boot** REST API backed by **Pos
 
 ## GitHub stats
 
-<p>
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=030817SOM&show_icons=true&theme=dark" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=030817SOM&layout=compact&theme=dark" />
-</p>
+![Followers](https://img.shields.io/github/followers/030817SOM?style=flat-square)
+![Repos](https://img.shields.io/badge/Public%20repos-update%20me-blue?style=flat-square)
+![Last commit](https://img.shields.io/github/last-commit/030817SOM/LinkSphere?style=flat-square)
 
 ## Get in touch
 
