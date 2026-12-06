@@ -1,58 +1,74 @@
 # Hey, I'm Wanga Somhlaba 👋
 
-Computer Science student passionate about building software, exploring AI, and understanding how systems work.
+Computer Science student who builds software, explores AI, and likes understanding how systems work under the hood.
 
-## About Me
+[![Portfolio](https://img.shields.io/badge/Portfolio-somhlabaportfolio.netlify.app-0A66C2?style=flat-square)](https://somhlabaportfolio.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Wanga%20Somhlaba-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wanga-somhlaba-53a99b351/)
+[![Email](https://img.shields.io/badge/Email-somhlabawanga03%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:somhlabawanga03@gmail.com)
 
-I'm a CS student learning to solve real problems through code. I'm interested in **software development**, **artificial intelligence**, **data science**, and **research**. I believe the best way to learn is by building projects, breaking things, and iterating.
+---
 
-I'm actively working on projects that combine these interests—from business systems to AI research exploration.
+## About me
 
-## 🛠️ Technologies & Skills
+I'm a CS student learning to solve real problems through code. My interests are **software development**, **artificial intelligence**, **data science** and **research**. I learn best by building projects, breaking them, and iterating.
 
-**Languages:** Java, Python, TypeScript  
-**Backend & Frameworks:** Spring Boot, Django  
-**Frontend:** React  
-**Databases:** PostgreSQL  
-**Tools & Concepts:** Git, REST APIs, Software Design Patterns, Machine Learning
+I'm currently working on projects that bring these interests together, from business systems to AI research.
 
-## 📌 Featured Projects
+## Technologies and skills
+
+| Area | Stack |
+|---|---|
+| **Languages** | Java, Python, TypeScript |
+| **Backend** | Spring Boot, Django |
+| **Frontend** | React |
+| **Databases** | PostgreSQL |
+| **Tools and concepts** | Git, REST APIs, software design patterns, machine learning |
+
+## Featured project
 
 ### [LinkSphere](https://github.com/030817SOM/LinkSphere)
-A Spring Boot business network management system built with PostgreSQL. Explores backend architecture, database design, and REST API development.
 
-### [AI Research Topic Explorer](https://github.com/030817SOM/AI-Research-Papers)
-A tool for collecting and analyzing research papers to discover emerging AI research topics. Combines data processing, analysis, and research exploration.
+A business network management system: a **Spring Boot** REST API backed by **PostgreSQL**, with a **React + TypeScript** admin dashboard.
 
-## 🚀 Currently Working On
+- Manages members and their sponsor network, customers, products and orders
+- CSV import and export with row-by-row validation
+- Dashboard, sales and analytics screens
+- Frontend runs in a **demo mode** (browser storage, fictional data) or connects to the live API
+
+**Focus areas:** backend architecture, database design, REST API design, and keeping the frontend and API contract in sync.
+
+**Stack:** Java · Spring Boot · PostgreSQL · React · TypeScript · Vite · Tailwind CSS
+
+## Currently working on
 
 - Building scalable backend systems with Spring Boot
 - Exploring research methodologies in AI
-- Improving my software design and architecture skills
+- Strengthening my software design and architecture skills
 - Developing machine learning projects
 
-## 📚 Currently Learning
+## Currently learning
 
-- Machine learning algorithms and applications
+- Machine learning algorithms and their applications
 - Advanced system design and architecture patterns
-- Data analysis and visualization techniques
-- Research paper analysis and literature reviews
+- Data analysis and visualization
+- Reading research papers and writing literature reviews
 
-## 💡 Interests & Hobbies
+## Interests
 
 - Reading AI and machine learning books
-- Exploring emerging research in artificial intelligence
-- Contributing to open source projects
+- Following emerging research in artificial intelligence
+- Contributing to open source
 - Experimenting with new technologies
 
-## 📊 GitHub Stats
+## GitHub stats
 
-(https://github-readme-stats.vercel.app/api?username=030817SOM&show_icons=true&theme=dark)
+![Wanga's GitHub stats](https://github-readme-stats.vercel.app/api?username=030817SOM&show_icons=true&theme=dark)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=030817SOM&layout=compact&theme=dark)
 
-## 🤝 Connect
+## Get in touch
 
 - **Email:** [somhlabawanga03@gmail.com](mailto:somhlabawanga03@gmail.com)
-- **LinkedIn:** [linkedin.com/in/wanga-somhlaba-53a99b351/](https://www.linkedin.com/in/wanga-somhlaba-53a99b351/)
+- **LinkedIn:** [linkedin.com/in/wanga-somhlaba-53a99b351](https://www.linkedin.com/in/wanga-somhlaba-53a99b351/)
 - **Portfolio:** [somhlabaportfolio.netlify.app](https://somhlabaportfolio.netlify.app/)
 
 ---
