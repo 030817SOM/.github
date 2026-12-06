@@ -62,8 +62,10 @@ A business network management system: a **Spring Boot** REST API backed by **Pos
 
 ## GitHub stats
 
-![Wanga's GitHub stats](https://github-readme-stats.vercel.app/api?username=030817SOM&show_icons=true&theme=dark)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=030817SOM&layout=compact&theme=dark)
+<p>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=030817SOM&show_icons=true&theme=dark" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=030817SOM&layout=compact&theme=dark" />
+</p>
 
 ## Get in touch
 
